@@ -1,0 +1,46 @@
+﻿@model SmartEventMVC.Models.Event
+
+<div class="container">
+    <h2 class="mb-4">Create Event</h2>
+
+    <form asp-action="Create" method="post">
+        <div class="row">
+
+            <div class="col-md-6 mt-2 mb-2">
+                <label>Event Name</label>
+                <input asp-for="EventName" class="form-control" />
+            </div>
+
+            <div class="col-md-6 mt-2 mb-2">
+                <label>Location</label>
+                <input asp-for="Location" class="form-control" />
+            </div>
+
+            <div class="col-md-6 mt-2 mb-2">
+                <label>Date</label>
+                <input asp-for="Date" type="date" class="form-control" />
+            </div>
+
+            <div class="col-md-6 mt-2 mb-2">
+                <label>Seats</label>
+                <input asp-for="Seat" class="form-control" />
+            </div>
+
+            <div class="col-md-6 mt-2 mb-2">
+                <label>Price</label>
+                <input asp-for="Price" class="form-control" />
+            </div>
+
+            <div class="col-md-12 mt-2 mb-2">
+                <label>Description</label>
+                <textarea asp-for="Description" class="form-control"></textarea>
+            </div>
+
+        </div>
+
+        <br />
+
+        <button type="submit" class="btn btn-success">Save</button>
+        <a asp-action="Index" class="btn btn-secondary">Back</a>
+    </form>
+</div>

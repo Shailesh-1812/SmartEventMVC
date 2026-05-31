@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\.NET Assignments\\SmartEventMVC\\SmartEventMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82E0F359-D1CB-4BE9-A284-AEC44C9EB7B2}|SmartEventMVC.csproj|c:\\.net assignments\\smarteventmvc\\smarteventmvc\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E0F359-D1CB-4BE9-A284-AEC44C9EB7B2}|SmartEventMVC.csproj|solutionrelative:controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E0F359-D1CB-4BE9-A284-AEC44C9EB7B2}|SmartEventMVC.csproj|c:\\.net assignments\\smarteventmvc\\smarteventmvc\\views\\event\\admindisplay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E0F359-D1CB-4BE9-A284-AEC44C9EB7B2}|SmartEventMVC.csproj|solutionrelative:views\\event\\admindisplay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E0F359-D1CB-4BE9-A284-AEC44C9EB7B2}|SmartEventMVC.csproj|c:\\.net assignments\\smarteventmvc\\smarteventmvc\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E0F359-D1CB-4BE9-A284-AEC44C9EB7B2}|SmartEventMVC.csproj|solutionrelative:models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDisplay.cshtml",
+              "DocumentMoniker": "C:\\.NET Assignments\\SmartEventMVC\\SmartEventMVC\\Views\\Event\\AdminDisplay.cshtml",
+              "RelativeDocumentMoniker": "Views\\Event\\AdminDisplay.cshtml",
+              "ToolTip": "C:\\.NET Assignments\\SmartEventMVC\\SmartEventMVC\\Views\\Event\\AdminDisplay.cshtml",
+              "RelativeToolTip": "Views\\Event\\AdminDisplay.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T05:35:27.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventController.cs",
+              "DocumentMoniker": "C:\\.NET Assignments\\SmartEventMVC\\SmartEventMVC\\Controllers\\EventController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventController.cs",
+              "ToolTip": "C:\\.NET Assignments\\SmartEventMVC\\SmartEventMVC\\Controllers\\EventController.cs",
+              "RelativeToolTip": "Controllers\\EventController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwBUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:32:34.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\.NET Assignments\\SmartEventMVC\\SmartEventMVC\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Models\\Admin.cs",
+              "ToolTip": "C:\\.NET Assignments\\SmartEventMVC\\SmartEventMVC\\Models\\Admin.cs",
+              "RelativeToolTip": "Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:30:48.208Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 60,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

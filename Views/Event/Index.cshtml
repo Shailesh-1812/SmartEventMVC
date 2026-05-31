@@ -1,0 +1,45 @@
+﻿@model List<SmartEventMVC.Models.Event>
+
+@{
+    var name = Context.Session.GetString("UN");
+    var role = Context.Session.GetString("UR");
+    var isAdmin = role != null && role.ToLower() == "admin";
+}
+
+<div class="col-md-12 bg-warning by-3 text-center">
+    <h2>Event List</h2>
+</div>
+<table class="table table-bordered text-center">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Location</th>
+        <th>Date</th>
+        <th>Seats</th>
+        <th>Price</th>
+        <th>Action</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.EventId</td>
+            <td>@item.EventName</td>
+            <td>@item.Location</td>
+            <td>@item.Date.ToShortDateString()</td>
+            <td>@item.Seat</td>
+            <td>@item.Price</td>
+            <td>
+                @if (isAdmin)
+                {
+                    <a asp-action="Edit" asp-route-id="@item.EventId">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@item.EventId">Delete</a>
+                }
+                else
+                {
+                    <a asp-controller="Booking" asp-action="Create" asp-route-id="@item.EventId">Book</a>
+                }
+            </td>
+        </tr>
+    }
+</table>

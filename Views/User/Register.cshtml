@@ -1,0 +1,130 @@
+﻿@model SmartEventMVC.Models.RegisterDTO
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+
+    <style>
+        body {
+            background: #f4f6f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        form {
+            width: 100%;
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 25px 35px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        input.form-control {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        div {
+            margin-bottom: 15px;
+        }
+
+        span {
+            font-size: 13px;
+            color: red;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #4a90e2;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background: #357abd;
+            }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #4a90e2;
+        }
+
+        .validation-summary-errors {
+            font-size: 14px;
+            color: red;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <form asp-action="Register" method="post">
+        @Html.AntiForgeryToken()
+
+        <h2>Register</h2>
+
+        <div>
+            <label>Name</label>
+            <input asp-for="Name" class="form-control" placeholder="Enter your name" />
+            <span asp-validation-for="Name"></span>
+        </div>
+
+        <div>
+            <label>Email</label>
+            <input asp-for="Email" type="email" class="form-control" placeholder="Enter your email" />
+            <span asp-validation-for="Email"></span>
+        </div>
+
+        <div>
+            <label>Password</label>
+            <input asp-for="Password" type="password" class="form-control" placeholder="Enter password" />
+            <span asp-validation-for="Password"></span>
+        </div>
+
+        <div>
+            <label>Confirm Password</label>
+            <input asp-for="ConfirmPassword" type="password" class="form-control" placeholder="Confirm password" />
+            <span asp-validation-for="ConfirmPassword"></span>
+        </div>
+
+        <div asp-validation-summary="All" class="validation-summary-errors"></div>
+
+        <button type="submit">Register</button>
+        <a asp-action="Login">Already have account? Login</a>
+
+    </form>
+
+    <!-- ✅ Validation Scripts -->
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery/jquery-3.6.0.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.19.3/jquery.validate.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate.unobtrusive/1.19.4/jquery.validate.unobtrusive.min.js"></script>
+
+</body>
+</html>

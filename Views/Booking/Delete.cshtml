@@ -1,0 +1,20 @@
+﻿@model SmartEventMVC.Models.Booking
+
+<h2>Cancel Booking</h2>
+
+<h4>Are you sure you want to cancel this booking?</h4>
+
+<div>
+    <p><b>Event Id:</b> @Model.EventId</p>
+    <p><b>Seats:</b> @Model.Seats</p>
+    <p><b>Total Amount:</b> @Model.TotalAmount</p>
+</div>
+
+<form asp-action="Delete" method="post">
+
+    <!-- ✅ IMPORTANT FIX -->
+    <input type="hidden" name="id" value="@Model.BookingId" />
+
+    <button type="submit" class="btn btn-danger">Cancel Booking</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>

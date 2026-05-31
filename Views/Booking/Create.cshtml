@@ -1,0 +1,29 @@
+﻿@model SmartEventMVC.Models.Booking
+@{
+    var Id = Context.Session.GetString("UID");
+}
+
+<div class="container">
+    <h3>Book Event</h3>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">@ViewBag.Error</div>
+    }
+
+    <form asp-action="Create" method="post">
+
+        <!-- ✅ Hidden fields -->
+        <input type="hidden" asp-for="UserId" value="@Id" />
+        <input type="hidden" asp-for="EventId" />
+
+        <div class="col-md-6 mt-2 mb-2">
+            <label>Seats</label>
+            <input asp-for="Seats" class="form-control" />
+        </div>
+
+        <br />
+
+        <button type="submit" class="btn btn-success">Confirm Booking</button>
+    </form>
+</div>

@@ -1,0 +1,51 @@
+﻿@model Admin
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0">
+
+        <!-- Header -->
+        <div class="card-header bg-success text-white text-center">
+            <h3 class="mb-0">Booking Details</h3>
+        </div>
+
+        <!-- Body -->
+        <div class="card-body">
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <strong>Booking ID:</strong>
+                </div>
+                <div class="col-md-6 text-end">
+                    @Model.booking
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <strong>Total Amount:</strong>
+                </div>
+                <div class="col-md-6 text-end text-success fw-bold">
+                    ₹ @Model.totalAmount
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <strong>User ID:</strong>
+                </div>
+                <div class="col-md-6 text-end">
+                    @Model.user
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <strong>Events ID:</strong>
+                </div>
+                <div class="col-md-6 text-end">
+                    @Model.events
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
